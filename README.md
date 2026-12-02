@@ -56,6 +56,8 @@ without returning to this page.
 22. [Configure a Gazebo world for LiDAR](docs/lidar-gazebo-world.md)
 23. [Run and debug the LiDAR simulation](docs/lidar-operation.md)
 
+**Optional next project.** [BotsTest](https://botstest.com/) has a [ROS 2 application roadmap](https://botstest.com/roadmaps/build/ros2-system-development/) for turning small ROS 2 nodes into a versioned package with launch files, configuration, and a verification checklist.
+
 ## Goal
 
 To provide reproducible, practical tutorials for students, robotics enthusiasts, and developers getting started with ROS 2.
